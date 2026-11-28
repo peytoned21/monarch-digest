@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "month": "November 2026",
-  "days_elapsed": 27,
+  "days_elapsed": 28,
   "days_in_month": 30,
-  "mtd_income": 30458.77,
-  "mtd_expenses": 11016.4,
-  "mtd_surplus": 19442.37,
-  "savings_rate_pct": 63.8,
-  "projected_month_expense": 12240.44,
-  "projected_savings": 18218.33,
+  "mtd_income": 28414.24,
+  "mtd_expenses": 11069.75,
+  "mtd_surplus": 17344.49,
+  "savings_rate_pct": 61.0,
+  "projected_month_expense": 11860.45,
+  "projected_savings": 16553.79,
   "top_categories": [
     {
       "category": "Taxes",
@@ -40,7 +40,7 @@
     },
     {
       "category": "Gas",
-      "amount": 268.34
+      "amount": 321.69
     }
   ]
 }

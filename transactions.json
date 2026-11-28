@@ -1,5 +1,13 @@
 [
   {
+    "id": "261642596397293672",
+    "date": "2026-11-27",
+    "merchant": "Gas N Go",
+    "category": "Gas",
+    "amount": -53.35,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
     "id": "261554399411642692",
     "date": "2026-11-26",
     "merchant": "Nordstrom Rack",
@@ -4110,45 +4118,5 @@
     "category": "Home Improvement",
     "amount": -42.08,
     "account": "Amex Gold Card"
-  },
-  {
-    "id": "253436002877513873",
-    "date": "2026-08-29",
-    "merchant": "The New York Times",
-    "category": "Subscriptions",
-    "amount": -8.0,
-    "account": "Chase Sapphire Preferred "
-  },
-  {
-    "id": "253529018642407605",
-    "date": "2026-08-29",
-    "merchant": "Live Oak Tavern",
-    "category": "Restaurants & Bars",
-    "amount": -45.36,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "253529018642407604",
-    "date": "2026-08-29",
-    "merchant": "Outrun Brewing",
-    "category": "Restaurants & Bars",
-    "amount": -1.0,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "253529018642407603",
-    "date": "2026-08-29",
-    "merchant": "Outrun Brewing",
-    "category": "Restaurants & Bars",
-    "amount": -17.43,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "253526585466889019",
-    "date": "2026-08-29",
-    "merchant": "Amazon",
-    "category": "Shopping",
-    "amount": -13.33,
-    "account": "Amazon Prime Card"
   }
 ]
