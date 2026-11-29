@@ -1,5 +1,101 @@
 [
   {
+    "id": "261772037580595992",
+    "date": "2026-11-28",
+    "merchant": "Google Fiber",
+    "category": "Subscriptions",
+    "amount": -82.99,
+    "account": "Amex Platinum Card"
+  },
+  {
+    "id": "261772037580595991",
+    "date": "2026-11-28",
+    "merchant": "Google Fiber",
+    "category": "Subscriptions",
+    "amount": -9.99,
+    "account": "Amex Platinum Card"
+  },
+  {
+    "id": "261772037580595990",
+    "date": "2026-11-28",
+    "merchant": "Google Fiber",
+    "category": "Subscriptions",
+    "amount": -10.99,
+    "account": "Amex Platinum Card"
+  },
+  {
+    "id": "261772037034287859",
+    "date": "2026-11-28",
+    "merchant": "McDonald's",
+    "category": "Restaurants & Bars",
+    "amount": -13.02,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "261772037034287858",
+    "date": "2026-11-28",
+    "merchant": "Wayfair",
+    "category": "Furniture & Housewares",
+    "amount": -570.54,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "261733326362976592",
+    "date": "2026-11-28",
+    "merchant": "Armk Concessions",
+    "category": "UGA Football/Sports",
+    "amount": -14.0,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "261733326362976591",
+    "date": "2026-11-28",
+    "merchant": "Anthropic",
+    "category": "Subscriptions",
+    "amount": -20.0,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "261729628092048315",
+    "date": "2026-11-28",
+    "merchant": "Kroger",
+    "category": "Groceries",
+    "amount": -1.76,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "261729628092048314",
+    "date": "2026-11-28",
+    "merchant": "Armk Concessions",
+    "category": "UGA Football/Sports",
+    "amount": -25.92,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "261729628092048313",
+    "date": "2026-11-28",
+    "merchant": "Kroger",
+    "category": "Groceries",
+    "amount": -112.61,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "261721945016312190",
+    "date": "2026-11-28",
+    "merchant": "Shutterfly",
+    "category": "Shopping",
+    "amount": -230.26,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "261721945016312189",
+    "date": "2026-11-28",
+    "merchant": "Walmart",
+    "category": "Shopping",
+    "amount": -90.64,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
     "id": "261642596397293672",
     "date": "2026-11-27",
     "merchant": "Gas N Go",
@@ -8,11 +104,59 @@
     "account": "Chase Sapphire Preferred "
   },
   {
+    "id": "261721945016312193",
+    "date": "2026-11-27",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -75.59,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "261721945016312192",
+    "date": "2026-11-27",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -32.39,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "261721945016312191",
+    "date": "2026-11-27",
+    "merchant": "Lands' End",
+    "category": "Clothing",
+    "amount": -134.06,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "261721829027029679",
+    "date": "2026-11-27",
+    "merchant": "The Home Depot",
+    "category": "Paychecks",
+    "amount": 250.0,
+    "account": "Wells Fargo Checking"
+  },
+  {
     "id": "261554399411642692",
     "date": "2026-11-26",
     "merchant": "Nordstrom Rack",
     "category": "Clothing",
     "amount": -172.7,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "261721945016312195",
+    "date": "2026-11-26",
+    "merchant": "Nordstrom Rack",
+    "category": "Clothing",
+    "amount": -118.73,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "261721945016312194",
+    "date": "2026-11-26",
+    "merchant": "Nordstrom Rack",
+    "category": "Clothing",
+    "amount": -53.97,
     "account": "Citi ThankYou Preferred (...3736)"
   },
   {
@@ -4109,14 +4253,6 @@
     "merchant": "HS & D Enterprises",
     "category": "Work Lunch",
     "amount": -9.01,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "253584149613322338",
-    "date": "2026-08-30",
-    "merchant": "The Home Depot",
-    "category": "Home Improvement",
-    "amount": -42.08,
     "account": "Amex Gold Card"
   }
 ]

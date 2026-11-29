@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "month": "November 2026",
-  "days_elapsed": 28,
+  "days_elapsed": 29,
   "days_in_month": 30,
-  "mtd_income": 28414.24,
-  "mtd_expenses": 11069.75,
-  "mtd_surplus": 17344.49,
-  "savings_rate_pct": 61.0,
-  "projected_month_expense": 11860.45,
-  "projected_savings": 16553.79,
+  "mtd_income": 21445.07,
+  "mtd_expenses": 12129.61,
+  "mtd_surplus": 9315.46,
+  "savings_rate_pct": 43.4,
+  "projected_month_expense": 12547.87,
+  "projected_savings": 8897.2,
   "top_categories": [
     {
       "category": "Taxes",
@@ -28,19 +28,19 @@
     },
     {
       "category": "Shopping",
-      "amount": 643.99
+      "amount": 995.07
     },
     {
       "category": "Restaurants & Bars",
-      "amount": 597.56
+      "amount": 610.58
+    },
+    {
+      "category": "Furniture & Housewares",
+      "amount": 570.54
     },
     {
       "category": "Clothing",
-      "amount": 465.19
-    },
-    {
-      "category": "Gas",
-      "amount": 321.69
+      "amount": 547.84
     }
   ]
 }
