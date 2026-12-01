@@ -1,46 +1,13 @@
 {
-  "as_of": "2026-11-29",
-  "month": "November 2026",
-  "days_elapsed": 29,
-  "days_in_month": 30,
-  "mtd_income": 21445.07,
-  "mtd_expenses": 12129.61,
-  "mtd_surplus": 9315.46,
-  "savings_rate_pct": 43.4,
-  "projected_month_expense": 12547.87,
-  "projected_savings": 8897.2,
-  "top_categories": [
-    {
-      "category": "Taxes",
-      "amount": 3367.75
-    },
-    {
-      "category": "529 Contributions",
-      "amount": 2000.0
-    },
-    {
-      "category": "Mortgage",
-      "amount": 1345.16
-    },
-    {
-      "category": "Auto Payment",
-      "amount": 1200.0
-    },
-    {
-      "category": "Shopping",
-      "amount": 995.07
-    },
-    {
-      "category": "Restaurants & Bars",
-      "amount": 610.58
-    },
-    {
-      "category": "Furniture & Housewares",
-      "amount": 570.54
-    },
-    {
-      "category": "Clothing",
-      "amount": 547.84
-    }
-  ]
+  "as_of": "2026-12-01",
+  "month": "December 2026",
+  "days_elapsed": 1,
+  "days_in_month": 31,
+  "mtd_income": 0.0,
+  "mtd_expenses": 0.0,
+  "mtd_surplus": 0.0,
+  "savings_rate_pct": 0.0,
+  "projected_month_expense": 0.0,
+  "projected_savings": 0.0,
+  "top_categories": []
 }
