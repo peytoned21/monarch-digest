@@ -1,5 +1,109 @@
 [
   {
+    "id": "262018188572565520",
+    "date": "2026-12-01",
+    "merchant": "Dauphin Dance Center",
+    "category": "Child Activities",
+    "amount": -85.0,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262018188572565519",
+    "date": "2026-12-01",
+    "merchant": "Breda Pest Management",
+    "category": "Pest Control",
+    "amount": -101.0,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262018188572565518",
+    "date": "2026-12-01",
+    "merchant": "Walmart",
+    "category": "Groceries",
+    "amount": 21.58,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262018188572565517",
+    "date": "2026-12-01",
+    "merchant": "Walmart",
+    "category": "Groceries",
+    "amount": 8.62,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262018188572565516",
+    "date": "2026-12-01",
+    "merchant": "Walmart",
+    "category": "Groceries",
+    "amount": 17.27,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262018188572565515",
+    "date": "2026-12-01",
+    "merchant": "Atlanta School",
+    "category": "Child Activities",
+    "amount": -216.0,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262018188572565514",
+    "date": "2026-12-01",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": 21.6,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262018188572565513",
+    "date": "2026-12-01",
+    "merchant": "Home Run Derby",
+    "category": "Auto Maintenance",
+    "amount": -39.99,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262009458092089349",
+    "date": "2026-12-01",
+    "merchant": "LastPass",
+    "category": "Subscriptions",
+    "amount": -36.0,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "261989902101454984",
+    "date": "2026-12-01",
+    "merchant": "HS Enterprises",
+    "category": "Work Lunch",
+    "amount": -4.24,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "261984279196541005",
+    "date": "2026-12-01",
+    "merchant": "Georgia Power Co.",
+    "category": "Gas & Electric",
+    "amount": -315.0,
+    "account": "Wealthfront Checking"
+  },
+  {
+    "id": "261936348638683612",
+    "date": "2026-12-01",
+    "merchant": "Wealthfront",
+    "category": "Interest",
+    "amount": 39.15,
+    "account": "Wealthfront Roth Staging Account"
+  },
+  {
+    "id": "261936347165434153",
+    "date": "2026-12-01",
+    "merchant": "Wealthfront",
+    "category": "Interest",
+    "amount": 138.38,
+    "account": "Wealthfront Checking"
+  },
+  {
     "id": "261772037580595992",
     "date": "2026-11-28",
     "merchant": "Google Fiber",
@@ -4165,38 +4269,6 @@
     "merchant": "AIG",
     "category": "Life Insurance",
     "amount": -87.28,
-    "account": "Wells Fargo Checking"
-  },
-  {
-    "id": "253834669069378471",
-    "date": "2026-09-02",
-    "merchant": "Tesla",
-    "category": "Subscriptions",
-    "amount": -10.79,
-    "account": "Wealthfront Checking"
-  },
-  {
-    "id": "253834669069378470",
-    "date": "2026-09-02",
-    "merchant": "First Tech Federal Credit Union",
-    "category": "Student Loans",
-    "amount": -1120.6,
-    "account": "Wealthfront Checking"
-  },
-  {
-    "id": "253925932712010452",
-    "date": "2026-09-02",
-    "merchant": "Atlanta School",
-    "category": "Child Activities",
-    "amount": -252.0,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254140614555148399",
-    "date": "2026-09-02",
-    "merchant": "Thomas June",
-    "category": "Subscriptions",
-    "amount": -40.0,
     "account": "Wells Fargo Checking"
   }
 ]

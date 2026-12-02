@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-01",
-  "days_to_40": 266,
+  "as_of": "2026-12-02",
+  "days_to_40": 265,
   "payoff_target_date": "2027-08-24",
   "debts": [
     {
@@ -24,5 +24,5 @@
   ],
   "total_target_debt": 18992.24,
   "mortgage_balance": 281275.27,
-  "monthly_payoff_needed": 2173.4
+  "monthly_payoff_needed": 2181.6
 }

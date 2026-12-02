@@ -1,13 +1,38 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "month": "December 2026",
-  "days_elapsed": 1,
+  "days_elapsed": 2,
   "days_in_month": 31,
-  "mtd_income": 0.0,
-  "mtd_expenses": 0.0,
-  "mtd_surplus": 0.0,
-  "savings_rate_pct": 0.0,
-  "projected_month_expense": 0.0,
-  "projected_savings": 0.0,
-  "top_categories": []
+  "mtd_income": 246.6,
+  "mtd_expenses": 797.23,
+  "mtd_surplus": -550.63,
+  "savings_rate_pct": -223.3,
+  "projected_month_expense": 12357.07,
+  "projected_savings": -12110.47,
+  "top_categories": [
+    {
+      "category": "Gas & Electric",
+      "amount": 315.0
+    },
+    {
+      "category": "Child Activities",
+      "amount": 301.0
+    },
+    {
+      "category": "Pest Control",
+      "amount": 101.0
+    },
+    {
+      "category": "Auto Maintenance",
+      "amount": 39.99
+    },
+    {
+      "category": "Subscriptions",
+      "amount": 36.0
+    },
+    {
+      "category": "Work Lunch",
+      "amount": 4.24
+    }
+  ]
 }
