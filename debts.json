@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-02",
-  "days_to_40": 265,
+  "as_of": "2026-12-03",
+  "days_to_40": 264,
   "payoff_target_date": "2027-08-24",
   "debts": [
     {
@@ -17,12 +17,12 @@
     },
     {
       "name": "Stanford",
-      "balance": 19702.6,
+      "balance": 18628.8,
       "rate": 3.0,
       "is_target": false
     }
   ],
   "total_target_debt": 18992.24,
   "mortgage_balance": 281275.27,
-  "monthly_payoff_needed": 2181.6
+  "monthly_payoff_needed": 2189.86
 }

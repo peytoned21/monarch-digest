@@ -1,15 +1,19 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "month": "December 2026",
-  "days_elapsed": 2,
+  "days_elapsed": 3,
   "days_in_month": 31,
-  "mtd_income": 246.6,
-  "mtd_expenses": 797.23,
-  "mtd_surplus": -550.63,
-  "savings_rate_pct": -223.3,
-  "projected_month_expense": 12357.07,
-  "projected_savings": -12110.47,
+  "mtd_income": 234.86,
+  "mtd_expenses": 3019.49,
+  "mtd_surplus": -2784.63,
+  "savings_rate_pct": -1185.7,
+  "projected_month_expense": 31201.4,
+  "projected_savings": -30966.54,
   "top_categories": [
+    {
+      "category": "Shopping",
+      "amount": 2066.93
+    },
     {
       "category": "Gas & Electric",
       "amount": 315.0
@@ -23,16 +27,20 @@
       "amount": 101.0
     },
     {
+      "category": "Subscriptions",
+      "amount": 46.79
+    },
+    {
+      "category": "Phone",
+      "amount": 40.0
+    },
+    {
       "category": "Auto Maintenance",
       "amount": 39.99
     },
     {
-      "category": "Subscriptions",
-      "amount": 36.0
-    },
-    {
-      "category": "Work Lunch",
-      "amount": 4.24
+      "category": "Restaurants & Bars",
+      "amount": 37.41
     }
   ]
 }

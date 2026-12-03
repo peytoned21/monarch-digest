@@ -1,5 +1,101 @@
 [
   {
+    "id": "262142293545264064",
+    "date": "2026-12-02",
+    "merchant": "SeatGeek",
+    "category": "UGA Football/Sports",
+    "amount": 49.5,
+    "account": "Wells Fargo Checking"
+  },
+  {
+    "id": "262142293545264063",
+    "date": "2026-12-02",
+    "merchant": "Thomas June",
+    "category": "Phone",
+    "amount": -40.0,
+    "account": "Wells Fargo Checking"
+  },
+  {
+    "id": "262121522371436863",
+    "date": "2026-12-02",
+    "merchant": "Monday Night Brewing",
+    "category": "Restaurants & Bars",
+    "amount": -7.83,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262121522371436862",
+    "date": "2026-12-02",
+    "merchant": "Ormsbys",
+    "category": "Shopping",
+    "amount": -2031.99,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262121522371436861",
+    "date": "2026-12-02",
+    "merchant": "American Express",
+    "category": "Restaurants & Bars",
+    "amount": 7.83,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262121522371436860",
+    "date": "2026-12-02",
+    "merchant": "Monday Night Brewing",
+    "category": "Restaurants & Bars",
+    "amount": -9.58,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262102837530403153",
+    "date": "2026-12-02",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -34.94,
+    "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262102835764600993",
+    "date": "2026-12-02",
+    "merchant": "Ormsby's",
+    "category": "Restaurants & Bars",
+    "amount": -20.0,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "262089919048917575",
+    "date": "2026-12-02",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -24.78,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262077667245760915",
+    "date": "2026-12-02",
+    "merchant": "Dunkin'",
+    "category": "Coffee Shops",
+    "amount": -6.85,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262077667245760914",
+    "date": "2026-12-02",
+    "merchant": "Shein",
+    "category": "Clothing",
+    "amount": -35.5,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262054645074961388",
+    "date": "2026-12-02",
+    "merchant": "Tesla",
+    "category": "Subscriptions",
+    "amount": -10.79,
+    "account": "Wealthfront Checking"
+  },
+  {
     "id": "262018188572565520",
     "date": "2026-12-01",
     "merchant": "Dauphin Dance Center",
@@ -4214,61 +4310,5 @@
     "category": "Shopping",
     "amount": 5.39,
     "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "253893021971456742",
-    "date": "2026-09-03",
-    "merchant": "The Home Depot",
-    "category": "Paychecks",
-    "amount": 5565.86,
-    "account": "Wealthfront Checking"
-  },
-  {
-    "id": "253976989527909290",
-    "date": "2026-09-03",
-    "merchant": "Publix",
-    "category": "Groceries",
-    "amount": -6.67,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "253976989527909289",
-    "date": "2026-09-03",
-    "merchant": "Publix",
-    "category": "Groceries",
-    "amount": -26.95,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "253920485908095500",
-    "date": "2026-09-03",
-    "merchant": "Khuan's Hair Design",
-    "category": "Beauty and Grooming",
-    "amount": -18.0,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "253920485908095499",
-    "date": "2026-09-03",
-    "merchant": "Panda Express",
-    "category": "Restaurants & Bars",
-    "amount": -14.31,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254140614555148398",
-    "date": "2026-09-03",
-    "merchant": "AIG",
-    "category": "Life Insurance",
-    "amount": -27.16,
-    "account": "Wells Fargo Checking"
-  },
-  {
-    "id": "254140614555148397",
-    "date": "2026-09-03",
-    "merchant": "AIG",
-    "category": "Life Insurance",
-    "amount": -87.28,
-    "account": "Wells Fargo Checking"
   }
 ]
