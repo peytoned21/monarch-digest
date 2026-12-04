@@ -1,46 +1,46 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "month": "December 2026",
-  "days_elapsed": 3,
+  "days_elapsed": 4,
   "days_in_month": 31,
-  "mtd_income": 234.86,
-  "mtd_expenses": 3019.49,
-  "mtd_surplus": -2784.63,
-  "savings_rate_pct": -1185.7,
-  "projected_month_expense": 31201.4,
-  "projected_savings": -30966.54,
+  "mtd_income": 346.15,
+  "mtd_expenses": 4593.1,
+  "mtd_surplus": -4246.95,
+  "savings_rate_pct": -1226.9,
+  "projected_month_expense": 35596.52,
+  "projected_savings": -35250.37,
   "top_categories": [
     {
       "category": "Shopping",
-      "amount": 2066.93
+      "amount": 2506.21
+    },
+    {
+      "category": "Child Activities",
+      "amount": 544.0
     },
     {
       "category": "Gas & Electric",
       "amount": 315.0
     },
     {
-      "category": "Child Activities",
-      "amount": 301.0
+      "category": "Furniture & Housewares",
+      "amount": 290.57
+    },
+    {
+      "category": "Cash & ATM",
+      "amount": 200.0
+    },
+    {
+      "category": "Clothing",
+      "amount": 169.56
+    },
+    {
+      "category": "Water",
+      "amount": 110.93
     },
     {
       "category": "Pest Control",
       "amount": 101.0
-    },
-    {
-      "category": "Subscriptions",
-      "amount": 46.79
-    },
-    {
-      "category": "Phone",
-      "amount": 40.0
-    },
-    {
-      "category": "Auto Maintenance",
-      "amount": 39.99
-    },
-    {
-      "category": "Restaurants & Bars",
-      "amount": 37.41
     }
   ]
 }

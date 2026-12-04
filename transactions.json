@@ -1,5 +1,93 @@
 [
   {
+    "id": "262252528522961524",
+    "date": "2026-12-04",
+    "merchant": "Dekalb Utility",
+    "category": "Water",
+    "amount": -110.93,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262252528522961523",
+    "date": "2026-12-04",
+    "merchant": "K Martial Arts",
+    "category": "Child Activities",
+    "amount": -243.0,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262228296207376960",
+    "date": "2026-12-03",
+    "merchant": "Wells Fargo",
+    "category": "Cash & ATM",
+    "amount": -200.0,
+    "account": "Wells Fargo Checking"
+  },
+  {
+    "id": "262228296207376959",
+    "date": "2026-12-03",
+    "merchant": "AIG",
+    "category": "Life Insurance",
+    "amount": -27.16,
+    "account": "Wells Fargo Checking"
+  },
+  {
+    "id": "262208930019484513",
+    "date": "2026-12-03",
+    "merchant": "Temu",
+    "category": "Shopping",
+    "amount": -10.35,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262208930019484512",
+    "date": "2026-12-03",
+    "merchant": "Wayfair",
+    "category": "Furniture & Housewares",
+    "amount": -290.57,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262208930019484511",
+    "date": "2026-12-03",
+    "merchant": "365 Retail Markets",
+    "category": "Groceries",
+    "amount": -2.58,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262197018232824697",
+    "date": "2026-12-03",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -41.03,
+    "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262197018232824696",
+    "date": "2026-12-03",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": 111.29,
+    "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262197017091973745",
+    "date": "2026-12-03",
+    "merchant": "Panda Express",
+    "category": "Restaurants & Bars",
+    "amount": -11.13,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "262185643637940818",
+    "date": "2026-12-03",
+    "merchant": "Dunkin'",
+    "category": "Coffee Shops",
+    "amount": -17.05,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
     "id": "262142293545264064",
     "date": "2026-12-02",
     "merchant": "SeatGeek",
@@ -94,6 +182,38 @@
     "category": "Subscriptions",
     "amount": -10.79,
     "account": "Wealthfront Checking"
+  },
+  {
+    "id": "262185643637940822",
+    "date": "2026-12-02",
+    "merchant": "Lands' End",
+    "category": "Clothing",
+    "amount": -134.06,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262185643637940821",
+    "date": "2026-12-02",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -9.72,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262185643637940820",
+    "date": "2026-12-02",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -5.18,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262185643637940819",
+    "date": "2026-12-02",
+    "merchant": "Vista Yoga",
+    "category": "Fitness",
+    "amount": -97.85,
+    "account": "Citi ThankYou Preferred (...3736)"
   },
   {
     "id": "262018188572565520",
@@ -4254,61 +4374,5 @@
     "category": "Gas",
     "amount": -6.47,
     "account": "Amex Gold Card"
-  },
-  {
-    "id": "254073142880707346",
-    "date": "2026-09-04",
-    "merchant": "ESPN+",
-    "category": "Subscriptions",
-    "amount": -12.99,
-    "account": "Chase Sapphire Preferred "
-  },
-  {
-    "id": "254034330862428374",
-    "date": "2026-09-04",
-    "merchant": "K Martial Arts",
-    "category": "Child Activities",
-    "amount": -243.0,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254034330862428373",
-    "date": "2026-09-04",
-    "merchant": "HS D Enterprises",
-    "category": "Work Lunch",
-    "amount": -9.01,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254010085744780081",
-    "date": "2026-09-04",
-    "merchant": "Walmart",
-    "category": "Shopping",
-    "amount": 5.39,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254140614555148395",
-    "date": "2026-09-04",
-    "merchant": "Dekalb County",
-    "category": "Water",
-    "amount": -100.29,
-    "account": "Wells Fargo Checking"
-  },
-  {
-    "id": "254098720294903859",
-    "date": "2026-09-04",
-    "merchant": "Spotify",
-    "category": "Subscriptions",
-    "amount": -12.99,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254379494712746076",
-    "date": "2026-09-04",
-    "merchant": "Walmart",
-    "category": "Shopping",
-    "amount": 5.39,
-    "account": "Citi ThankYou Preferred (...3736)"
   }
 ]
