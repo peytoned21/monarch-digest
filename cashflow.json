@@ -1,22 +1,26 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "month": "December 2026",
-  "days_elapsed": 4,
+  "days_elapsed": 5,
   "days_in_month": 31,
-  "mtd_income": 346.15,
-  "mtd_expenses": 4593.1,
-  "mtd_surplus": -4246.95,
-  "savings_rate_pct": -1226.9,
-  "projected_month_expense": 35596.52,
-  "projected_savings": -35250.37,
+  "mtd_income": 422.07,
+  "mtd_expenses": 5446.67,
+  "mtd_surplus": -5024.6,
+  "savings_rate_pct": -1190.5,
+  "projected_month_expense": 33769.35,
+  "projected_savings": -33347.28,
   "top_categories": [
     {
       "category": "Shopping",
-      "amount": 2506.21
+      "amount": 2635.94
     },
     {
       "category": "Child Activities",
       "amount": 544.0
+    },
+    {
+      "category": "Liquor Store",
+      "amount": 410.32
     },
     {
       "category": "Gas & Electric",
@@ -27,20 +31,16 @@
       "amount": 290.57
     },
     {
+      "category": "Travel & Vacation",
+      "amount": 214.34
+    },
+    {
       "category": "Cash & ATM",
       "amount": 200.0
     },
     {
       "category": "Clothing",
       "amount": 169.56
-    },
-    {
-      "category": "Water",
-      "amount": 110.93
-    },
-    {
-      "category": "Pest Control",
-      "amount": 101.0
     }
   ]
 }

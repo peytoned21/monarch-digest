@@ -1,5 +1,45 @@
 [
   {
+    "id": "262352050591835103",
+    "date": "2026-12-05",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": -43.0,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262352050591835102",
+    "date": "2026-12-05",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": -171.34,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262352050591835101",
+    "date": "2026-12-05",
+    "merchant": "hopper inc",
+    "category": "Travel & Vacation",
+    "amount": 0.0,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262352050591835100",
+    "date": "2026-12-05",
+    "merchant": "hopper inc",
+    "category": "Travel & Vacation",
+    "amount": 0.0,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262352050591835099",
+    "date": "2026-12-05",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": 0.0,
+    "account": "Frontier Mastercard"
+  },
+  {
     "id": "262252528522961524",
     "date": "2026-12-04",
     "merchant": "Dekalb Utility",
@@ -14,6 +54,86 @@
     "category": "Child Activities",
     "amount": -243.0,
     "account": "Amex Gold Card"
+  },
+  {
+    "id": "262296078957617642",
+    "date": "2026-12-04",
+    "merchant": "Wine and Spirits",
+    "category": "Liquor Store",
+    "amount": -187.4,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262296078957617641",
+    "date": "2026-12-04",
+    "merchant": "Wine and Spirits",
+    "category": "Liquor Store",
+    "amount": -222.92,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262296078957617640",
+    "date": "2026-12-04",
+    "merchant": "American Express",
+    "category": "Restaurants & Bars",
+    "amount": -8.63,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262292078841504131",
+    "date": "2026-12-04",
+    "merchant": "ESPN+",
+    "category": "Subscriptions",
+    "amount": -13.99,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "262292078841504130",
+    "date": "2026-12-04",
+    "merchant": "Park Mates",
+    "category": "Parking & Tolls",
+    "amount": -13.98,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "262274063605375065",
+    "date": "2026-12-04",
+    "merchant": "The Children's Place",
+    "category": "Shopping",
+    "amount": -32.78,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262274063605375064",
+    "date": "2026-12-04",
+    "merchant": "Walmart",
+    "category": "Shopping",
+    "amount": -39.95,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262274063605375063",
+    "date": "2026-12-04",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -49.59,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262274063605375062",
+    "date": "2026-12-04",
+    "merchant": "Walmart",
+    "category": "Shopping",
+    "amount": -57.0,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262274063605375061",
+    "date": "2026-12-04",
+    "merchant": "Spotify",
+    "category": "Subscriptions",
+    "amount": -12.99,
+    "account": "Citi ThankYou Preferred (...3736)"
   },
   {
     "id": "262228296207376960",
@@ -214,6 +334,14 @@
     "category": "Fitness",
     "amount": -97.85,
     "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262339300075446754",
+    "date": "2026-12-02",
+    "merchant": "Dunkin'",
+    "category": "Coffee Shops",
+    "amount": 6.85,
+    "account": "Amex Gold Card"
   },
   {
     "id": "262018188572565520",
@@ -4342,37 +4470,5 @@
     "category": "Gas",
     "amount": -50.8,
     "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254145165789176720",
-    "date": "2026-09-05",
-    "merchant": "Proof of the Pudding",
-    "category": "Restaurants & Bars",
-    "amount": -7.76,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254145165789176719",
-    "date": "2026-09-05",
-    "merchant": "Proof of the Pudding",
-    "category": "Restaurants & Bars",
-    "amount": -7.76,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254145165789176718",
-    "date": "2026-09-05",
-    "merchant": "Temu",
-    "category": "Shopping",
-    "amount": -34.26,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254145165789176717",
-    "date": "2026-09-05",
-    "merchant": "Chevron",
-    "category": "Gas",
-    "amount": -6.47,
-    "account": "Amex Gold Card"
   }
 ]
