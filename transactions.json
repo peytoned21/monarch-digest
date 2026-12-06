@@ -1,5 +1,13 @@
 [
   {
+    "id": "262442449685651878",
+    "date": "2026-12-06",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": -46.0,
+    "account": "Frontier Mastercard"
+  },
+  {
     "id": "262352050591835103",
     "date": "2026-12-05",
     "merchant": "Frontier Airlines",
@@ -38,6 +46,94 @@
     "category": "Travel & Vacation",
     "amount": 0.0,
     "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262425044865458278",
+    "date": "2026-12-05",
+    "merchant": "Travel Reservation Usa",
+    "category": "Travel & Vacation",
+    "amount": -159.24,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262397175217988058",
+    "date": "2026-12-05",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": -46.0,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262397175217988057",
+    "date": "2026-12-05",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": -232.46,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262397175217988056",
+    "date": "2026-12-05",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": 0.0,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262397175217988055",
+    "date": "2026-12-05",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": 0.0,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262382464063709416",
+    "date": "2026-12-05",
+    "merchant": "Kroger",
+    "category": "Groceries",
+    "amount": -52.64,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262382464063709415",
+    "date": "2026-12-05",
+    "merchant": "Kroger",
+    "category": "Groceries",
+    "amount": -1.44,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262382464063709414",
+    "date": "2026-12-05",
+    "merchant": "Pickle Barrel Cafe",
+    "category": "Restaurants & Bars",
+    "amount": -27.41,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262382464063709413",
+    "date": "2026-12-05",
+    "merchant": "Wayfair",
+    "category": "Furniture & Housewares",
+    "amount": -52.91,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262359358057161098",
+    "date": "2026-12-05",
+    "merchant": "Club Pilates",
+    "category": "Fitness",
+    "amount": -99.0,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262359358057161097",
+    "date": "2026-12-05",
+    "merchant": "Chick-fil-A",
+    "category": "Restaurants & Bars",
+    "amount": -9.67,
+    "account": "Citi ThankYou Preferred (...3736)"
   },
   {
     "id": "262252528522961524",
@@ -206,6 +302,14 @@
     "category": "Coffee Shops",
     "amount": -17.05,
     "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262383451627266814",
+    "date": "2026-12-03",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -70.26,
+    "account": "Amazon Prime Card"
   },
   {
     "id": "262142293545264064",
@@ -4422,53 +4526,5 @@
     "category": "Subscriptions",
     "amount": -3.99,
     "account": "Amex Gold Card"
-  },
-  {
-    "id": "254163486783775383",
-    "date": "2026-09-06",
-    "merchant": "Holly Jolly Cabin",
-    "category": "Travel: Helenback",
-    "amount": -2220.62,
-    "account": "Chase Sapphire Preferred "
-  },
-  {
-    "id": "254254095486886214",
-    "date": "2026-09-06",
-    "merchant": "Amazon",
-    "category": "Shopping",
-    "amount": -30.23,
-    "account": "Amazon Prime Card"
-  },
-  {
-    "id": "254254094619713779",
-    "date": "2026-09-06",
-    "merchant": "Tesla",
-    "category": "Gas",
-    "amount": -1.67,
-    "account": "Chase Sapphire Preferred "
-  },
-  {
-    "id": "254200060979388732",
-    "date": "2026-09-06",
-    "merchant": "Old Hickory House",
-    "category": "Restaurants & Bars",
-    "amount": -11.13,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254200060979388731",
-    "date": "2026-09-06",
-    "merchant": "Publix",
-    "category": "Groceries",
-    "amount": -12.95,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254379494712746075",
-    "date": "2026-09-06",
-    "merchant": "Shell",
-    "category": "Gas",
-    "amount": -50.8,
-    "account": "Citi ThankYou Preferred (...3736)"
   }
 ]

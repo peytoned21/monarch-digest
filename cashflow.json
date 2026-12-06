@@ -1,18 +1,22 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "month": "December 2026",
-  "days_elapsed": 5,
+  "days_elapsed": 6,
   "days_in_month": 31,
   "mtd_income": 422.07,
-  "mtd_expenses": 5446.67,
-  "mtd_surplus": -5024.6,
-  "savings_rate_pct": -1190.5,
-  "projected_month_expense": 33769.35,
-  "projected_savings": -33347.28,
+  "mtd_expenses": 6240.94,
+  "mtd_surplus": -5818.87,
+  "savings_rate_pct": -1378.7,
+  "projected_month_expense": 32244.86,
+  "projected_savings": -31822.79,
   "top_categories": [
     {
       "category": "Shopping",
-      "amount": 2635.94
+      "amount": 2706.2
+    },
+    {
+      "category": "Travel & Vacation",
+      "amount": 698.04
     },
     {
       "category": "Child Activities",
@@ -23,24 +27,20 @@
       "amount": 410.32
     },
     {
+      "category": "Furniture & Housewares",
+      "amount": 343.48
+    },
+    {
       "category": "Gas & Electric",
       "amount": 315.0
-    },
-    {
-      "category": "Furniture & Housewares",
-      "amount": 290.57
-    },
-    {
-      "category": "Travel & Vacation",
-      "amount": 214.34
     },
     {
       "category": "Cash & ATM",
       "amount": 200.0
     },
     {
-      "category": "Clothing",
-      "amount": 169.56
+      "category": "Fitness",
+      "amount": 196.85
     }
   ]
 }
