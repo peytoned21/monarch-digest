@@ -1,5 +1,13 @@
 [
   {
+    "id": "262623370124665174",
+    "date": "2026-12-08",
+    "merchant": "Macy's",
+    "category": "Clothing",
+    "amount": -107.99,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
     "id": "262511509121213382",
     "date": "2026-12-07",
     "merchant": "Henderson Mill Elementary School",
@@ -13,6 +21,102 @@
     "merchant": "Dunkin'",
     "category": "Coffee Shops",
     "amount": -6.04,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262623370124665182",
+    "date": "2026-12-07",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -47.0,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665181",
+    "date": "2026-12-07",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -50.62,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665180",
+    "date": "2026-12-07",
+    "merchant": "TaskRabbit",
+    "category": "Shopping",
+    "amount": -70.63,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665179",
+    "date": "2026-12-07",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -56.07,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665178",
+    "date": "2026-12-07",
+    "merchant": "Waffle House",
+    "category": "Restaurants & Bars",
+    "amount": -14.75,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665177",
+    "date": "2026-12-07",
+    "merchant": "Walgreens",
+    "category": "Medical",
+    "amount": -7.27,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665176",
+    "date": "2026-12-07",
+    "merchant": "Chick-fil-A",
+    "category": "Restaurants & Bars",
+    "amount": -10.78,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665175",
+    "date": "2026-12-07",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -64.78,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262565724449349851",
+    "date": "2026-12-07",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -13.21,
+    "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262565724449349850",
+    "date": "2026-12-07",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -18.35,
+    "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262555537378320552",
+    "date": "2026-12-07",
+    "merchant": "Nike",
+    "category": "Shopping",
+    "amount": -23.47,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262555537378320551",
+    "date": "2026-12-07",
+    "merchant": "HS Enterprises",
+    "category": "Work Lunch",
+    "amount": -6.63,
     "account": "Amex Gold Card"
   },
   {
@@ -62,6 +166,54 @@
     "category": "Travel & Vacation",
     "amount": -277.62,
     "account": "Amex Gold Card"
+  },
+  {
+    "id": "262623370124665186",
+    "date": "2026-12-06",
+    "merchant": "Kang Nam Japanese",
+    "category": "Restaurants & Bars",
+    "amount": -23.7,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665185",
+    "date": "2026-12-06",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -84.59,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665184",
+    "date": "2026-12-06",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -269.99,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665183",
+    "date": "2026-12-06",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -89.64,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262578004470734974",
+    "date": "2026-12-06",
+    "merchant": "Frontier",
+    "category": "Travel & Vacation",
+    "amount": 232.46,
+    "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262578004470734973",
+    "date": "2026-12-06",
+    "merchant": "Frontier Airlines",
+    "category": "Travel & Vacation",
+    "amount": 46.0,
+    "account": "Frontier Mastercard"
   },
   {
     "id": "262352050591835103",
@@ -214,6 +366,22 @@
     "category": "Travel & Vacation",
     "amount": -43.0,
     "account": "Frontier Mastercard"
+  },
+  {
+    "id": "262623370124665192",
+    "date": "2026-12-05",
+    "merchant": "Kroger",
+    "category": "Groceries",
+    "amount": -3.59,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262623370124665189",
+    "date": "2026-12-05",
+    "merchant": "Harmony Massage",
+    "category": "Personal",
+    "amount": -131.25,
+    "account": "Citi ThankYou Preferred (...3736)"
   },
   {
     "id": "262252528522961524",
