@@ -1,46 +1,46 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "month": "December 2026",
-  "days_elapsed": 8,
+  "days_elapsed": 10,
   "days_in_month": 31,
-  "mtd_income": 515.17,
-  "mtd_expenses": 7427.41,
-  "mtd_surplus": -6912.24,
-  "savings_rate_pct": -1341.7,
-  "projected_month_expense": 28781.21,
-  "projected_savings": -28266.04,
+  "mtd_income": 365.01,
+  "mtd_expenses": 10066.78,
+  "mtd_surplus": -9701.77,
+  "savings_rate_pct": -2657.9,
+  "projected_month_expense": 31207.02,
+  "projected_savings": -30842.01,
   "top_categories": [
     {
-      "category": "Shopping",
-      "amount": 2882.48
+      "category": "Home & Auto Insurance",
+      "amount": 2487.86
+    },
+    {
+      "category": "Work Expense",
+      "amount": 2404.99
+    },
+    {
+      "category": "Home Improvement",
+      "amount": 1040.14
     },
     {
       "category": "Travel & Vacation",
       "amount": 930.65
     },
     {
-      "category": "Home Improvement",
-      "amount": 686.44
-    },
-    {
-      "category": "Child Activities",
-      "amount": 544.0
+      "category": "Shopping",
+      "amount": 511.41
     },
     {
       "category": "Liquor Store",
       "amount": 410.32
     },
     {
-      "category": "Gas & Electric",
-      "amount": 315.0
+      "category": "Child Activities",
+      "amount": 354.0
     },
     {
       "category": "Clothing",
       "amount": 277.55
-    },
-    {
-      "category": "Cash & ATM",
-      "amount": 200.0
     }
   ]
 }

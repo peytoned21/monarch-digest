@@ -1,11 +1,83 @@
 [
   {
+    "id": "262731120340049947",
+    "date": "2026-12-09",
+    "merchant": "eBay",
+    "category": "Shopping",
+    "amount": -3.19,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262731120340049946",
+    "date": "2026-12-09",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": -3.7,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262731120340049945",
+    "date": "2026-12-09",
+    "merchant": "Pho Bac",
+    "category": "Restaurants & Bars",
+    "amount": -69.83,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262730723913311048",
+    "date": "2026-12-09",
+    "merchant": "HS D Enterprises",
+    "category": "Work Lunch",
+    "amount": -10.07,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262730723913311047",
+    "date": "2026-12-09",
+    "merchant": "Northlake Plumbing Service",
+    "category": "Home Improvement",
+    "amount": -350.0,
+    "account": "Amex Gold Card"
+  },
+  {
     "id": "262623370124665174",
     "date": "2026-12-08",
     "merchant": "Macy's",
     "category": "Clothing",
     "amount": -107.99,
     "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262658379999028087",
+    "date": "2026-12-08",
+    "merchant": "Netflix",
+    "category": "Subscriptions",
+    "amount": -8.99,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "262658379999028086",
+    "date": "2026-12-08",
+    "merchant": "Allstate",
+    "category": "Home & Auto Insurance",
+    "amount": -2487.86,
+    "account": "Chase Sapphire Preferred "
+  },
+  {
+    "id": "262642987927806899",
+    "date": "2026-12-08",
+    "merchant": "Walmart",
+    "category": "Shopping",
+    "amount": -30.73,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262642987927806898",
+    "date": "2026-12-08",
+    "merchant": "Tiffany Nichole Hair",
+    "category": "Beauty and Grooming",
+    "amount": -268.75,
+    "account": "Amex Gold Card"
   },
   {
     "id": "262511509121213382",
@@ -4598,85 +4670,5 @@
     "category": "Parking & Tolls",
     "amount": -20.0,
     "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254527177581601664",
-    "date": "2026-09-10",
-    "merchant": "Amazon",
-    "category": "Shopping",
-    "amount": -20.64,
-    "account": "Amazon Prime Card"
-  },
-  {
-    "id": "254591009035330180",
-    "date": "2026-09-10",
-    "merchant": "DeKalb County Tax Commissioner",
-    "category": "Taxes",
-    "amount": -47.06,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254591009035330179",
-    "date": "2026-09-10",
-    "merchant": "Buford Highway Farmers Market",
-    "category": "Groceries",
-    "amount": -50.72,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254591009035330178",
-    "date": "2026-09-10",
-    "merchant": "HS D Enterprises",
-    "category": "Work Lunch",
-    "amount": -9.01,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254591009035330177",
-    "date": "2026-09-10",
-    "merchant": "Lightricks",
-    "category": "Subscriptions",
-    "amount": -39.99,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254648830069252446",
-    "date": "2026-09-10",
-    "merchant": "Walmart",
-    "category": "Shopping",
-    "amount": -34.55,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254647236639531514",
-    "date": "2026-09-10",
-    "merchant": "SeatGeek",
-    "category": "Entertainment & Recreation",
-    "amount": 94.5,
-    "account": "Wells Fargo Checking"
-  },
-  {
-    "id": "254647236639531513",
-    "date": "2026-09-10",
-    "merchant": "ATM",
-    "category": "Cash & ATM",
-    "amount": -300.0,
-    "account": "Wells Fargo Checking"
-  },
-  {
-    "id": "254466730694222591",
-    "date": "2026-09-09",
-    "merchant": "Dekra",
-    "category": "Restaurants & Bars",
-    "amount": -25.0,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254458509796516183",
-    "date": "2026-09-09",
-    "merchant": "Venmo",
-    "category": "Fantasy Football",
-    "amount": -400.0,
-    "account": "Wealthfront Checking"
   }
 ]
