@@ -1,5 +1,45 @@
 [
   {
+    "id": "262817498359866178",
+    "date": "2026-12-10",
+    "merchant": "Dunkin'",
+    "category": "Coffee Shops",
+    "amount": -4.63,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262817498359866176",
+    "date": "2026-12-10",
+    "merchant": "HS Enterprises",
+    "category": "Work Lunch",
+    "amount": -9.01,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262804896645849480",
+    "date": "2026-12-10",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -48.65,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262804896645849479",
+    "date": "2026-12-10",
+    "merchant": "Chick-fil-A",
+    "category": "Restaurants & Bars",
+    "amount": -5.39,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262775723037499504",
+    "date": "2026-12-10",
+    "merchant": "The Home Depot",
+    "category": "Paychecks",
+    "amount": 9469.14,
+    "account": "Wealthfront Checking"
+  },
+  {
     "id": "262731120340049947",
     "date": "2026-12-09",
     "merchant": "eBay",
@@ -38,6 +78,30 @@
     "category": "Home Improvement",
     "amount": -350.0,
     "account": "Amex Gold Card"
+  },
+  {
+    "id": "262817498359866174",
+    "date": "2026-12-09",
+    "merchant": "Shein",
+    "category": "Clothing",
+    "amount": 1.69,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262752337488978292",
+    "date": "2026-12-09",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -97.15,
+    "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262752337488978291",
+    "date": "2026-12-09",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -85.12,
+    "account": "Amazon Prime Card"
   },
   {
     "id": "262623370124665174",
@@ -190,6 +254,30 @@
     "category": "Work Lunch",
     "amount": -6.63,
     "account": "Amex Gold Card"
+  },
+  {
+    "id": "262817498359866175",
+    "date": "2026-12-07",
+    "merchant": "Dunkin'",
+    "category": "Coffee Shops",
+    "amount": 0.15,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262811355975721105",
+    "date": "2026-12-07",
+    "merchant": "Lydia Sanchez",
+    "category": "Home Improvement",
+    "amount": -1000.0,
+    "account": "Wells Fargo Checking"
+  },
+  {
+    "id": "262804896645849481",
+    "date": "2026-12-07",
+    "merchant": "The Home Depot",
+    "category": "Home Improvement",
+    "amount": 53.94,
+    "account": "Citi ThankYou Preferred (...3736)"
   },
   {
     "id": "262442449685651878",
@@ -630,6 +718,14 @@
     "category": "Shopping",
     "amount": -70.26,
     "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262817498359866177",
+    "date": "2026-12-03",
+    "merchant": "Wayfair",
+    "category": "Furniture & Housewares",
+    "amount": -290.57,
+    "account": "Amex Gold Card"
   },
   {
     "id": "262142293545264064",
@@ -4653,22 +4749,6 @@
     "merchant": "The Grove Restaurant",
     "category": "Restaurants & Bars",
     "amount": -58.55,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254709964775301288",
-    "date": "2026-09-11",
-    "merchant": "Cava",
-    "category": "Restaurants & Bars",
-    "amount": -212.04,
-    "account": "Chase Sapphire Preferred "
-  },
-  {
-    "id": "254648830069252445",
-    "date": "2026-09-11",
-    "merchant": "State Road and Toll",
-    "category": "Parking & Tolls",
-    "amount": -20.0,
     "account": "Citi ThankYou Preferred (...3736)"
   }
 ]
