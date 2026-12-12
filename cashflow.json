@@ -1,26 +1,22 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "month": "December 2026",
-  "days_elapsed": 11,
+  "days_elapsed": 12,
   "days_in_month": 31,
-  "mtd_income": 9859.73,
-  "mtd_expenses": 11366.72,
-  "mtd_surplus": -1506.99,
-  "savings_rate_pct": -15.3,
-  "projected_month_expense": 32033.48,
-  "projected_savings": -22173.75,
+  "mtd_income": 9907.88,
+  "mtd_expenses": 9011.32,
+  "mtd_surplus": 896.56,
+  "savings_rate_pct": 9.0,
+  "projected_month_expense": 23279.24,
+  "projected_savings": -13371.36,
   "top_categories": [
     {
       "category": "Home & Auto Insurance",
       "amount": 2487.86
     },
     {
-      "category": "Work Expense",
-      "amount": 2404.99
-    },
-    {
       "category": "Home Improvement",
-      "amount": 2040.14
+      "amount": 2015.36
     },
     {
       "category": "Travel & Vacation",
@@ -28,19 +24,23 @@
     },
     {
       "category": "Shopping",
-      "amount": 718.86
+      "amount": 789.87
     },
     {
       "category": "Liquor Store",
-      "amount": 410.32
+      "amount": 440.51
     },
     {
       "category": "Furniture & Housewares",
       "amount": 343.48
     },
     {
-      "category": "Restaurants & Bars",
-      "amount": 280.63
+      "category": "Child Activities",
+      "amount": 269.0
+    },
+    {
+      "category": "Beauty and Grooming",
+      "amount": 268.75
     }
   ]
 }

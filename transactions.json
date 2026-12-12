@@ -1,5 +1,21 @@
 [
   {
+    "id": "262903960153564031",
+    "date": "2026-12-11",
+    "merchant": "TaskRabbit",
+    "category": "Shopping",
+    "amount": -105.95,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262903960153564030",
+    "date": "2026-12-11",
+    "merchant": "Hightower",
+    "category": "Liquor Store",
+    "amount": -30.19,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
     "id": "262817498359866178",
     "date": "2026-12-10",
     "merchant": "Dunkin'",
@@ -38,6 +54,38 @@
     "category": "Paychecks",
     "amount": 9469.14,
     "account": "Wealthfront Checking"
+  },
+  {
+    "id": "262904716493529545",
+    "date": "2026-12-10",
+    "merchant": "Shein",
+    "category": "Clothing",
+    "amount": 48.15,
+    "account": "Amex Gold Card"
+  },
+  {
+    "id": "262903960153564033",
+    "date": "2026-12-10",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -12.24,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262903960153564032",
+    "date": "2026-12-10",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -13.87,
+    "account": "Citi ThankYou Preferred (...3736)"
+  },
+  {
+    "id": "262860684379759117",
+    "date": "2026-12-10",
+    "merchant": "Lightricks",
+    "category": "Subscriptions",
+    "amount": -39.99,
+    "account": "Amex Gold Card"
   },
   {
     "id": "262731120340049947",
@@ -102,6 +150,14 @@
     "category": "Shopping",
     "amount": -85.12,
     "account": "Amazon Prime Card"
+  },
+  {
+    "id": "262903960153564034",
+    "date": "2026-12-09",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -22.54,
+    "account": "Citi ThankYou Preferred (...3736)"
   },
   {
     "id": "262623370124665174",
@@ -4717,38 +4773,6 @@
     "merchant": "Michaels",
     "category": "Furniture & Housewares",
     "amount": -18.6,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254761129079677569",
-    "date": "2026-09-12",
-    "merchant": "Temu",
-    "category": "Shopping",
-    "amount": -49.23,
-    "account": "Amex Gold Card"
-  },
-  {
-    "id": "254740994090541455",
-    "date": "2026-09-12",
-    "merchant": "Kroger",
-    "category": "Gas",
-    "amount": -60.3,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "254740994090541454",
-    "date": "2026-09-12",
-    "merchant": "The Grove Restaurant",
-    "category": "Restaurants & Bars",
-    "amount": -48.55,
-    "account": "Citi ThankYou Preferred (...3736)"
-  },
-  {
-    "id": "255011717979775088",
-    "date": "2026-09-12",
-    "merchant": "The Grove Restaurant",
-    "category": "Restaurants & Bars",
-    "amount": -58.55,
     "account": "Citi ThankYou Preferred (...3736)"
   }
 ]
